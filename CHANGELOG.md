@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.13.1](https://github.com/unabandoned/cli-progress/compare/cli-progress-v3.13.0...cli-progress-v3.13.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency string-width to v9 ([#12](https://github.com/unabandoned/cli-progress/issues/12)) ([6d9290f](https://github.com/unabandoned/cli-progress/commit/6d9290f8f42b2978eb3e4041f0c7828630179a25))
+
 ## [3.13.0](https://github.com/unabandoned/cli-progress/compare/cli-progress-v3.12.0...cli-progress-v3.13.0) (2026-10-08)
 
 
